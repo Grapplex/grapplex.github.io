@@ -5,15 +5,32 @@
 			<name>OTR</name>
 			<longname>Otaria</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-02-23</releasedate>
+			<releasedate>2026-12-21</releasedate>
 		</set>
 	</sets>
 	<cards>
 		<card>
+			<name>Nausea Projector</name>
+			<text>Whenever you discard one or more cards, each opponent loses that much life. This ability triggers only once each turn.</text>
+			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/91.png" num="114">OTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
 			<name>Krosan Ragevine</name>
 			<text>Trample
 Whenever you cast a spell from your graveyard, you may return Krosan Ragevine from your graveyard to the battlefield tapped.</text>
-			<set rarity="mythic" picurl="https://grapplex.github.io/sets/OTR-files/img/177.png" num="189">OTR</set>
+			<set rarity="mythic" picurl="https://grapplex.github.io/sets/OTR-files/img/175.png" num="189">OTR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -30,7 +47,7 @@ Whenever you cast a spell from your graveyard, you may return Krosan Ragevine fr
 		<card>
 			<name>Plains</name>
 			<text></text>
-			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/236.png" num="262">OTR</set>
+			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/233.png" num="262">OTR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -45,7 +62,7 @@ Whenever you cast a spell from your graveyard, you may return Krosan Ragevine fr
 		<card>
 			<name>Island</name>
 			<text></text>
-			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/237.png" num="263">OTR</set>
+			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/234.png" num="263">OTR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -60,7 +77,7 @@ Whenever you cast a spell from your graveyard, you may return Krosan Ragevine fr
 		<card>
 			<name>Swamp</name>
 			<text></text>
-			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/238.png" num="264">OTR</set>
+			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/235.png" num="264">OTR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -75,7 +92,7 @@ Whenever you cast a spell from your graveyard, you may return Krosan Ragevine fr
 		<card>
 			<name>Mountain</name>
 			<text></text>
-			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/239.png" num="265">OTR</set>
+			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/236.png" num="265">OTR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -90,7 +107,7 @@ Whenever you cast a spell from your graveyard, you may return Krosan Ragevine fr
 		<card>
 			<name>Forest</name>
 			<text></text>
-			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/240.png" num="266">OTR</set>
+			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/237.png" num="266">OTR</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -101,6 +118,138 @@ Whenever you cast a spell from your graveyard, you may return Krosan Ragevine fr
 				<coloridentity>G</coloridentity>
 			</prop>
 			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Shadowblood Vista</name>
+			<text>({T}: Add {B} or {R}.)
+Shadowblood Vista enters the battlefield tapped unless seven or more cards are in your graveyard.</text>
+			<set rarity="rare" picurl="https://grapplex.github.io/sets/OTR-files/img/247.png" num="256">OTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Swamp Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Skycloud Vista</name>
+			<text>({T}: Add {W} or {U}.)
+Skycloud Vista enters the battlefield tapped unless seven or more cards are in your graveyard.</text>
+			<set rarity="rare" picurl="https://grapplex.github.io/sets/OTR-files/img/248.png" num="257">OTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Plains Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Sungrass Vista</name>
+			<text>({T}: Add {G} or {W}.)
+Sungrass Vista enters the battlefield tapped unless seven or more cards are in your graveyard.</text>
+			<set rarity="rare" picurl="https://grapplex.github.io/sets/OTR-files/img/249.png" num="258">OTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Forest Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Faithless Recall</name>
+			<text>As an additional cost to cast Faithless Recall, discard two cards.
+Draw two cards.
+Flashback {2}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
+			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/252.png" num="146">OTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Mindscreamer</name>
+			<text>When Mindscreamer enters the battlefield, draw a card, then discard a card.
+Dementia summoning {1}{U} ({1}{U}, Discard this card: Create a token that&apos;s a copy of it, except it&apos;s a 1/1 Nightmare in addition to its other types. Summon as a sorcery.)</text>
+			<set rarity="common" picurl="https://grapplex.github.io/sets/OTR-files/img/260.png" num="72">OTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Nightmare</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Darkwater Vista</name>
+			<text>({T}: Add {U} or {B}.)
+Darkwater Vista enters the battlefield tapped unless seven or more cards are in your graveyard.</text>
+			<set rarity="rare" picurl="https://grapplex.github.io/sets/OTR-files/img/268.png" num="254">OTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Island Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mossfire Vista</name>
+			<text>({T}: Add {R} or {G}.)
+Mossfire Vista enters the battlefield tapped unless seven or more cards are in your graveyard.</text>
+			<set rarity="rare" picurl="https://grapplex.github.io/sets/OTR-files/img/269.png" num="255">OTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land — Mountain Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Martial Wish</name>
+			<text>You may reveal a battle or planeswalker card you own from outside the game and put it into your hand. Exile Martial Wish.</text>
+			<set rarity="rare" picurl="https://grapplex.github.io/sets/OTR-files/img/281.png" num="35">OTR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
 		</card>
 	</cards>
 </cockatrice_carddatabase>
