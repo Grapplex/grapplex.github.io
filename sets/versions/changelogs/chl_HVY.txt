@@ -1,4 +1,88 @@
-﻿VERSION 6 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+Lost in a Lost World added.
+
+To Tame a Land removed.
+
+Chord of Valor
+rules_text: {T}: Add {G} or {W}. Put a +1/+1 counter on Chord of Valor.
+At the beginning of combat on your turn, you may have Chord of Valor become a 0/0 Avatar creature with shielded until end of turn. [i](Prevent all damage that would be dealt to it.)[/i] => {T}: Add {G} or {W}. Put a +1/+1 counter on Chord of Valor.
+At the beginning of combat on your turn, you may have Chord of Valor become a 0/0 Avatar creature with shielded until end of turn.
+
+So Far, So Good, So What!
+rules_text: When So Far, So Good, So What! enters the battlefield, you may sacrifice a creature. When you do, draw a card and create a tapped Treasure token. [i](It's an artifact with “{T}, Sacrifice this artifact: Add one mana of any color.”)[/i] => When So Far, So Good, So What! enters the battlefield, you may sacrifice a creature. When you do, draw a card and create a tapped Treasure token. [i](It's an artifact with “{T}, Sacrifice this token: Add one mana of any color.”)[/i]
+
+Disciple of Venom
+rules_text: When Disciple of Venom dies, choose one —
+• Create a 1/1 red Elemental creature token.
+• Create a Treasure token. [i](It's an artifact with “{T}, Sacrifice this artifact: Add one mana of any color.”)[/i] => When Disciple of Venom dies, choose one —
+• Create a 1/1 red Elemental creature token.
+• Create a Treasure token. [i](It's an artifact with “{T}, Sacrifice this token: Add one mana of any color.”)[/i]
+
+Louder than Hell
+rules_text: Until end of turn, whenever a creature you control attacks or dies, create a Treasure token. [i](It's an artifact with “{T}, Sacrifice this artifact: Add one mana of any color.”)[/i] => Until end of turn, whenever a creature you control attacks or dies, create a Treasure token. [i](It's an artifact with “{T}, Sacrifice this token: Add one mana of any color.”)[/i]
+
+Vulgar Axegrinder
+rules_text: Flash
+When Vulgar Axegrinder enters the battlefield, target creature you control gains shielded until end of turn. [i](Prevent all damage that would be dealt to it.)[/i] => Flash
+When Vulgar Axegrinder enters the battlefield, target creature you control gains shielded until end of turn.
+
+Encircling Tyrant
+rules_text: Trample, haste
+Encircling Tyrant enters the battlefield with X +1/+1 counters on it. When it does, it gains shielded until your next turn. [i](Prevent all damage that would be dealt to it.)[/i]
+Helvete {X}{G}{G}{G} [i](You may cast this from your graveyard by sacrificing a creature and paying its helvete cost reduced by that creature's power. It enters with a finality counter on it.)[/i] => Trample, haste
+Encircling Tyrant enters the battlefield with X +1/+1 counters on it. When it does, it gains shielded until your next turn.
+Helvete {X}{G}{G}{G} [i](You may cast this from your graveyard by sacrificing a creature and paying its helvete cost reduced by that creature's power. It enters with a finality counter on it.)[/i]
+
+Damage Case
+rules_text: Alchemy [i](As an additional cost to cast this, you may tap a creature you control. Reduce this spell's mana cost by that creature's power.)[/i]
+Damage Case has shielded as long as it's attacking. [i](Prevent all damage that would be dealt to it.)[/i] => Alchemy [i](As an additional cost to cast this, you may tap a creature you control. Reduce this spell's mana cost by that creature's power.)[/i]
+Damage Case has shielded as long as it's attacking.
+
+Metal Charm
+rules_text: Choose one —
+• Target creature gains shielded until end of turn. [i](Prevent all damage that would be dealt to it.)[/i]
+• Destroy target noncreature enchantment.
+• Put a +1/+1 counter on target creature. => Choose one —
+• Target creature gains shielded until end of turn.
+• Destroy target noncreature enchantment.
+• Put a +1/+1 counter on target creature.
+
+Thulean Mysteries
+rules_text: When Thulêan Mysteries enters the battlefield, you may sacrifice a creature. If you do, search your library for a creature card with lesser or equal mana value. Put that card onto the battlefield, then shuffle
+Whenever you sacrifice a creature, create a tapped Treasure token. [i](It's an artifact with “{T}, Sacrifice this artifact: Add one mana of any color.”)[/i] => When Thulêan Mysteries enters the battlefield, you may sacrifice a creature. If you do, search your library for a creature card with lesser or equal mana value. Put that card onto the battlefield, then shuffle
+Whenever you sacrifice a creature, create a tapped Treasure token. [i](It's an artifact with “{T}, Sacrifice this token: Add one mana of any color.”)[/i]
+
+Stormtrooper of Death
+rules_text: Vigilance
+When Stormtrooper of Death enters the battlefield, create a Treasure token. [i](It's an artifact with “{T}, Sacrifice this artifact: Add one mana of any color.”)[/i] => Vigilance
+When Stormtrooper of Death enters the battlefield, create a Treasure token. [i](It's an artifact with “{T}, Sacrifice this token: Add one mana of any color.”)[/i]
+
+Lieve, Black Metal Witch
+type: Legendary Planeswalker — Lieve => Emblem
+cost: {1}{B}{R} => 
+rules_text: [+1]: You may discard a card. If you do, draw a card. Then if you discarded a nonland card this way, create a tapped Treasure token.
+[-2]: Choose target creature, instant, or sorcery card in your graveyard. You may cast that card this turn.
+[-4]: You get an emblem with “Whenever you cast a spell from anywhere other than your hand, you draw a card and each opponent loses 1 life.” => Whenever you cast a spell from anywhere other than your hand, you draw a card and each opponent loses 1 life.
+special_text: [+1]: You may discard a card. If you do, draw a card. Then if you discarded a nonland card this way, create a tapped Treasure token.
+[-2]: Choose target creature, instant, or sorcery card in your graveyard. You may cast that card this turn.
+[-4]: You get an emblem with “Whenever you cast a spell from anywhere other than your hand, you draw a card and each opponent loses 1 life.” => 
+loyalty: 3 => 
+
+Lieve, Black Metal Witch
+type: Emblem => Legendary Planeswalker — Lieve
+cost:  => {1}{B}{R}
+rules_text: Whenever you cast a spell from anywhere other than your hand, you draw a card and each opponent loses 1 life. => [+1]: You may discard a card. If you do, draw a card. Then if you discarded a nonland card this way, create a tapped Treasure token.
+[-2]: Choose target creature, instant, or sorcery card in your graveyard. You may cast that card this turn.
+[-4]: You get an emblem with “Whenever you cast a spell from anywhere other than your hand, you draw a card and each opponent loses 1 life.”
+special_text:  => [+1]: You may discard a card. If you do, draw a card. Then if you discarded a nonland card this way, create a tapped Treasure token.
+[-2]: Choose target creature, instant, or sorcery card in your graveyard. You may cast that card this turn.
+[-4]: You get an emblem with “Whenever you cast a spell from anywhere other than your hand, you draw a card and each opponent loses 1 life.”
+loyalty:  => 3
+
+
+VERSION 6 CHANGELOG
 ====================
 
 
